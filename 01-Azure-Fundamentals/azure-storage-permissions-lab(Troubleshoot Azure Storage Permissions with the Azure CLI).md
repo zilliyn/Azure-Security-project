@@ -1,6 +1,6 @@
 # Troubleshooting Azure Storage Permissions with the Azure CLI
 
-A hands-on walkthrough demonstrating how to diagnose a missing Azure Storage **data-plane** role, apply **least-privilege RBAC** at the **container scope**, and verify access boundaries using the Azure CLI in PowerShell.
+A hand-on walkthrough demonstrating how to diagnose a missing Azure Storage **data-plane** role, apply **least-privilege RBAC** at the **container scope**, and verify access boundaries using the Azure CLI in PowerShell.
 
 ---
 
