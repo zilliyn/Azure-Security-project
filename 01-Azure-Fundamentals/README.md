@@ -11,3 +11,4 @@ Learn:
 Learning resource: Microsoft Learn – Azure training.
 
 Certification: AZ-900 (optional foundation)
+LAB:cybr
